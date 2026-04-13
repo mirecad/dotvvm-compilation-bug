@@ -10,19 +10,12 @@ namespace Dotvvm.Compilation.Bug.ViewModels
     {
 
 		public string Title { get; set;}
-		public TestEnum TestProperty { get; set;}
+		public int TestProperty { get; set;}
 
 		public DefaultViewModel()
 		{
 			Title = "Hello from DotVVM!";
 		}
 
-    }
-
-	public enum  TestEnum
-	{
-		First,
-		Second,
-		Third
     }
 }
