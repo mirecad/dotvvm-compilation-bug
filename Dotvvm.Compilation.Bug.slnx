@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="./Dotvvm.Compilation.Bug.Tests/Dotvvm.Compilation.Bug.Tests.csproj" />
+  <Project Path="./Dotvvm.Compilation.Bug/Dotvvm.Compilation.Bug.csproj" />
+</Solution>
